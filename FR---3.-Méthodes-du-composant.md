@@ -1,0 +1,8 @@
+### New AJUI_Banner ( )
+Cette méthode va vous permettre de générer une instance de AJUI Banner sous forme d’objet. Cet objet va contenir l’ensemble des propriétés pouvant composer une bannière et les formules permettant de modifier les valeurs de celle-ci. Nous reviendrons sur chaque propriété et la formule liée à chacune dans le prochain chapitre.
+
+### Dialog_HDI_AJUI_Banner ( )
+Cette méthode HDI (How Do I) permet de faire appel à un formulaire partagé du composant. C’est un formulaire d'exemple que nous fournissons afin que vous ayez un aperçu du rendu du composant (les captures d’écran du chapitre 1 sont faites à partir du HDI).
+
+### AJUIB_Info ( )
+Cette méthode retourne l’information concernant la version de votre composant. 
