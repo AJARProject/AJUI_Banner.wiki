@@ -1,4 +1,3 @@
-# Liste des propriétés
 Une bannière possède un ensemble de propriétés qui vont permettre de définir sa représentation dans le formulaire hôte.
 
 Dans ce chapitre, nous allons passer en revue les différentes propriétés existantes accessibles par une formule faisant office de Setter et également de Getter si on ne leur passe aucun paramètre.
