@@ -21,7 +21,7 @@
 * Introduction
 
   * [Introduction](https://github.com/AJARProject/AJUI_Banner/wiki/FR---0.-Introduction)
-  * [Prise en main](https://github.com/AJARProject/AJUI_Banner/wiki/FR--1.-Prise-en-main)
+  * [Prise en main](https://github.com/AJARProject/AJUI_Banner/wiki/FR---1.-Prise-en-main)
 
 * Théorie
 
