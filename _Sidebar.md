@@ -3,7 +3,7 @@
 **User Manual** :us:
 * Theory
 
-  * [Introduction](https://github.com/AJARProject/AJUI_Banner/wiki/1.-Introduction)
+  * [Introduction](https://github.com/AJARProject/AJUI_Banner/wiki/0.-Introduction)
   * [Banners](https://github.com/AJARProject/AJUI_Banner/wiki/2.-Banners)
 
 * Practice
@@ -17,7 +17,7 @@
 
 * Théorie
 
-  * [Introduction](https://github.com/AJARProject/AJUI_Banner/wiki/FR---1.-Introduction)
+  * [Introduction](https://github.com/AJARProject/AJUI_Banner/wiki/FR---0.-Introduction)
   * [Les bannières](https://github.com/AJARProject/AJUI_Banner/wiki/FR---2.-Les-bannières)
 
 * Pratique
@@ -25,4 +25,4 @@
   * [Méthodes du composant](https://github.com/AJARProject/AJUI_Banner/wiki/FR---3.-Méthodes-du-composant)
   * [Propriétés et formules](https://github.com/AJARProject/AJUI_Banner/wiki/FR--4.-Propriétés-et-formules)
   * [Formules de gestion de la bannière](https://github.com/AJARProject/AJUI_Banner/wiki/FR-5.-Formules-de-gestion-de-la-bannière)
-  * [Prise en main](https://github.com/AJARProject/AJUI_Banner/wiki/FR-6.-Prise-en-main)
+  * [Prise en main](https://github.com/AJARProject/AJUI_Banner/wiki/FR--1.-Prise-en-main)
