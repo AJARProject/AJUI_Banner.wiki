@@ -1,4 +1,4 @@
-AJUI Banner est un composant relativement simple à prendre en main si vous avez bien assimilé les différentes propriétés à disposition dans l’objet. 
+AJUI Banner est un composant relativement simple à prendre en main
 
 Pour cela, nous allons vous présenter succinctement trois extraits de code vous permettant la création de bannières.
 
