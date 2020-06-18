@@ -1,1 +1,1 @@
-AJUI Banner 1.7.0 - Friday, 07 February 2020
+AJUI Banner 1.7.2 - Thursday, 18 June 2020
