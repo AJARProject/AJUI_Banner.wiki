@@ -13,7 +13,7 @@ La gestion de la visibilité de l’image n’est pas pris en charge par le comp
 
 ### Cas 1 : Bannière « Window » avec texte
 
-```
+```4d
 Form.banner:=New AJUI_Banner
 Form.banner.Banner("window")
 Form.banner.isPicture(False)
@@ -23,7 +23,7 @@ Form.banner.DrawBanner()
 
 ### Cas 2 : Bannière « Window » avec image
 
-```
+```4d
 Form.banner:=New AJUI_Banner
 Form.banner.Banner("window")
 Form.banner.isPicture(True)
@@ -33,7 +33,7 @@ Form.banner.DrawBanner()
 
 ### Cas 3 : Bannière « cornerRibbon » positionnée en bas à droite
 
-```
+```4d
 Form.banner:=New AJUI_Banner
 Form.banner.Banner("cornerRibbon")
 Form.banner.Message("Corner Ribbon")
@@ -53,7 +53,7 @@ Depuis la V18R3, vous pouvez remplacer l'instance retournée par **New AJUI_Bann
 
 La seule différence en terme de code se trouvent lors de la création de l'instance : 
 
-````
+````4d
   //avec les formules
     $myBanner:=new AJUI_Banner ()
 
